@@ -1,0 +1,6 @@
+{
+  "name": "faunia",
+  "description": "A welcoming neighborhood companion app to scan lost animals, register local pets, connect with veterinary services, and shop for quality food, litter, and essentials.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
